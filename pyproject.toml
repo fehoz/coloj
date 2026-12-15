@@ -1,0 +1,4 @@
+[project]
+name = "coloj"
+version = "0.1.0"
+description = "coloj: compact text utility for line wrap (python)"
