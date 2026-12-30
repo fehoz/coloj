@@ -1,8 +1,8 @@
-# coloj
+# picut
 
-coloj grew out of a script I kept copying between projects to handle line wrap in text strings.
+picut, the saboruw release, is a compact text utility for line wrap, written in Python.
 
-coloj: compact text utility for line wrap (python)
+picut: compact text utility for line wrap (python)
 
 ## Docs
 
@@ -26,7 +26,7 @@ No runtime dependencies. Tested with Python 3.10+.
 ## Usage
 
 ```sh
-python -m coloj input.txt
+python -m picut input.txt
 ```
 
 Or from code:
@@ -84,13 +84,13 @@ Case folding is not the same as lowercasing for some scripts. The longest common
 ## Example report
 
 ```
-coloj: string 1: ok - case folding is not the same as lowercasing for some scripts
-coloj: string 2: fix - the longest common subsequence is quadratic in time without 
-coloj: string 3: fix - Unicode normalization (NFC vs NFD) changes byte-level compar
-coloj: string 4: ok - a similarity ratio needs a stated denominator to be comparab
-coloj: string 5: fix - whitespace includes more than space and tab in Unicode
-coloj: string 6: ok - grapheme clusters, not code points, are what users see as ch
-coloj: string 7: fix - case folding is not the same as lowercasing for some scripts
+picut: string 1: ok - case folding is not the same as lowercasing for some scripts
+picut: string 2: fix - the longest common subsequence is quadratic in time without 
+picut: string 3: fix - Unicode normalization (NFC vs NFD) changes byte-level compar
+picut: string 4: ok - a similarity ratio needs a stated denominator to be comparab
+picut: string 5: fix - whitespace includes more than space and tab in Unicode
+picut: string 6: ok - grapheme clusters, not code points, are what users see as ch
+picut: string 7: fix - case folding is not the same as lowercasing for some scripts
 ```
 
 ## Testing
